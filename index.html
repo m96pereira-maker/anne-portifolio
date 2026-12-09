@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Anne Patrocínio — Estética & Bem-estar em Ubá-MG. Limpeza de pele, design de sobrancelhas, massagem relaxante e protocolos corporais com atendimento humanizado e resultados naturais."
+    />
+    <title>Anne Patrocínio — Estética & Bem-estar | Ubá-MG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="assets/images/logotipo.PNG" />
+    <link rel="apple-touch-icon" href="assets/images/logotipo.PNG" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <script src="scripts/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#hero" aria-label="Ir para o topo">
+          <img class="brand__logo" src="assets/images/logotipo.PNG" alt="" />
+          <span>
+            <strong>Anne Patrocínio</strong>
+            <small>Estética &amp; Bem-estar</small>
+          </span>
+        </a>
+
+        <a class="topbar__cta" href="https://wa.me/5532984101157" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="hero">
+        <div class="container hero__grid reveal">
+          <div class="hero__content">
+            <span class="eyebrow">Cuidado premium, sem complicação</span>
+            <h1>Uma experiência de estética acolhedora, elegante e feita para sua rotina.</h1>
+            <p class="lead">
+              Unimos técnica, atendimento humanizado e uma rotina de beleza prática para
+              mulheres que querem se sentir bem com confiança e leveza.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--primary" href="#servicos">Conhecer serviços</a>
+              <a class="button button--ghost" href="https://wa.me/5532984101157" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="hero__image">
+            <img src="assets/hero-profissional.png" alt="Anne Patrocínio — Estética & Bem-estar" loading="eager" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="sobre">
+        <div class="container split about reveal">
+          <div class="about__content">
+            <span class="eyebrow">Sobre a Anne</span>
+            <h2>Um espaço pensado para acolher, cuidar e simplificar sua rotina.</h2>
+            <p>
+              A Anne Patrocínio nasceu para atender mulheres que buscam mais do que um procedimento:
+              querem segurança, orientação clara e uma experiência agradável do início ao fim.
+            </p>
+            <p>
+              Cada etapa foi desenhada para transmitir confiança, com protocolos higienizados,
+              técnica atualizada e resultados naturais, valorizando sua beleza sem excessos.
+            </p>
+          </div>
+
+          <aside class="about__panel" aria-label="Pilares do atendimento Anne Patrocínio">
+            <h3>Pilares da experiência Anne Patrocínio</h3>
+            <ul class="about__list">
+              <li>
+                <strong>Diagnóstico individual</strong>
+                <span>Plano de cuidado adaptado à sua rotina, sem promessas irreais.</span>
+              </li>
+              <li>
+                <strong>Ambiente seguro e acolhedor</strong>
+                <span>Higiene rigorosa, atendimento pontual e comunicação sempre clara.</span>
+              </li>
+              <li>
+                <strong>Resultados progressivos</strong>
+                <span>Foco em constância e naturalidade para sustentar autoestima no dia a dia.</span>
+              </li>
+            </ul>
+            <p class="about__note">Atendimento com hora marcada e acompanhamento pós-sessão.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="servicos">
+        <div class="container">
+          <div class="section-head services-head reveal">
+            <span class="eyebrow">Serviços</span>
+            <h2>Tratamentos escolhidos para gerar percepção de valor e cuidado real.</h2>
+            <p>
+              Protocolos pensados para equilibrar resultado, conforto e constância na sua
+              rotina de autocuidado.
+            </p>
+          </div>
+
+          <div class="services-tabs" role="tablist" aria-label="Categorias de serviços">
+            <button class="services-tab is-active" role="tab" aria-selected="true" aria-controls="panel-facial" id="tab-facial" data-tab="facial">Facial &amp; Peelings</button>
+            <button class="services-tab" role="tab" aria-selected="false" aria-controls="panel-corporal" id="tab-corporal" data-tab="corporal">Massagens, Terapias &amp; Corporal</button>
+          </div>
+
+          <div class="services-panels">
+            <div class="services-panel is-active" role="tabpanel" id="panel-facial" aria-labelledby="tab-facial">
+              <div class="services-carousel" data-category="facial" role="region" aria-label="Serviços Faciais e Peelings">
+                <div class="services-carousel__track">
+                <article class="card service-card reveal" data-service="Limpeza de Pele" data-slug="limpeza-de-pele">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/limpeza-de-pele.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">01</span>
+                    <h3>Limpeza de Pele</h3>
+                    <p>Protocolo que combina técnicas de higienização, esfoliação, extração cuidadosa e hidratação intensa. O resultado é uma pele profundamente limpa, com textura uniforme, poros reduzidos e luminosidade radiante.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Limpeza de Pele">
+                      <li>Duração: 1h a 1h30</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Limpeza%20de%20Pele" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Limpeza de Pele - Skin Premium" data-slug="limpeza-de-pele-skin-premium">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/limpeza-de-pele-skin-premium.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">02</span>
+                    <h3>Limpeza de Pele - Skin Premium</h3>
+                    <p>Muito além de uma limpeza comum, este protocolo exclusivo une o cuidado clínico ao bem-estar. Plano de tratamento sob medida para a queixa principal, combinado com limpeza profunda e robusta, além de um momento relaxante com massagem (ombros, mãos ou cabeça) para aliviar tensões enquanto a pele se renova.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Limpeza de Pele - Skin Premium">
+                      <li>Duração: 1h30 a 2h</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Limpeza%20de%20Pele%20-%20Skin%20Premium" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Recuperação Pré-Limpeza de Pele" data-slug="recuperacao-pre-limpeza-de-pele">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/recuperacao-pre-limpeza-de-pele.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">03</span>
+                    <h3>Recuperação Pré-Limpeza de Pele</h3>
+                    <p>Preparação da pele antes da limpeza profunda, focada em reparar e melhorar a proteção da barreira cutânea e elevar a hidratação.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Recuperação Pré-Limpeza de Pele">
+                      <li>Duração: Sob avaliação</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Recupera%C3%A7%C3%A3o%20Pr%C3%A9-Limpeza%20de%20Pele" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Peeling Anti-Idade" data-slug="peeling-anti-idade">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/peeling-anti-idade.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">04</span>
+                    <h3>Peeling Anti-Idade</h3>
+                    <p>Atua em 3 fatores: linhas de expressão, rugas e manchas. O ácido mandélico age por estímulo físico (aumentando a taxa de renovação celular) e químico (autorregulando a produção de melanina para suavizar manchas da idade e alterações solares).</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Peeling Anti-Idade">
+                      <li>Duração: Sob avaliação</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Peeling%20Anti-Idade" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Peeling Hidratante e Antioxidante" data-slug="peeling-hidratante-antioxidante">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/peeling-hidratante-antioxidante.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">05</span>
+                    <h3>Peeling Hidratante e Antioxidante</h3>
+                    <p>Indicado para todos os tipos de pele, inclusive as sensíveis, com rosácea ou acne. Restaura a barreira cutânea, hidrata profundamente e reforça a resistência da pele.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Peeling Hidratante e Antioxidante">
+                      <li>Duração: Sob avaliação</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Peeling%20Hidratante%20e%20Antioxidante" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Peeling Clareador" data-slug="peeling-clareador">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/peeling-clareador.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">06</span>
+                    <h3>Peeling Clareador</h3>
+                    <p>Atua diretamente na remoção de células pigmentadas e na prevenção de novas marcas escuras. Inibe a melanogênese e a cascata inflamatória, fortalece a pele, melhora a luminosidade e promove limpeza celular profunda com ação rejuvenescedora.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Peeling Clareador">
+                      <li>Duração: Sob avaliação</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Peeling%20Clareador" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Massagem Facial" data-slug="massagem-facial">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/massagem-facial.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">07</span>
+                    <h3>Massagem Facial</h3>
+                    <p>Estimula a circulação, relaxa os músculos e promove o brilho natural da pele. Com movimentos suaves e precisos, reduz o inchaço, melhora o tônus e auxilia também no alívio de dores de cabeça.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Massagem Facial">
+                      <li>Duração: 30min</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Massagem%20Facial" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                </div>
+              </div>
+              <button class="services-carousel__btn services-carousel__btn--prev" aria-label="Serviço anterior" type="button">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="services-carousel__btn services-carousel__btn--next" aria-label="Próximo serviço" type="button">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+
+            <div class="services-panel" role="tabpanel" id="panel-corporal" aria-labelledby="tab-corporal" hidden>
+              <div class="services-carousel" data-category="corporal" role="region" aria-label="Serviços Massagens, Terapias e Corporal">
+                <div class="services-carousel__track">
+                <article class="card service-card reveal" data-service="Massagem Relaxante" data-slug="massagem-relaxante">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/massagem-relaxante.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">08</span>
+                    <h3>Massagem Relaxante</h3>
+                    <p>1 hora de atendimento exclusivo para aliviar as tensões do dia a dia, unindo manobras relaxantes, aromaterapia e técnica de respiração.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Massagem Relaxante">
+                      <li>Duração: 60min</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Massagem%20Relaxante" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Massagem Relaxante c/ Pedras Quentes" data-slug="massagem-relaxante-pedras-quentes">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/massagem-relaxante-pedras-quentes.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">09</span>
+                    <h3>Massagem Relaxante c/ Pedras Quentes</h3>
+                    <p>Une manobras manuais e pedras vulcânicas aquecidas. O calor dilata os vasos sanguíneos, alcança fibras musculares mais profundas, alivia dores e reduz o estresse de forma intensa.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Massagem Relaxante c/ Pedras Quentes">
+                      <li>Duração: 60min</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Massagem%20Relaxante%20c%2F%20Pedras%20Quentes" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Drenagem Linfática" data-slug="drenagem-linfatica">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/drenagem-linfatica.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">10</span>
+                    <h3>Drenagem Linfática</h3>
+                    <p>Técnica de massagem suave e rítmica que estimula o sistema linfático a eliminar o excesso de líquidos e toxinas acumulados nos tecidos, reduzindo inchaço, melhorando a circulação e auxiliando na recuperação pós-cirúrgica.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Drenagem Linfática">
+                      <li>Duração: 1h a 1h30</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Drenagem%20Linf%C3%A1tica" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Ventosa" data-slug="ventosa">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/ventosa.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">11</span>
+                    <h3>Ventosa</h3>
+                    <p>Técnica terapêutica com copos de sucção a vácuo sobre a pele para melhorar a circulação sanguínea local, soltar a musculatura e promover relaxamento corporal.</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Ventosa">
+                      <li>Duração: 30min</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Ventosa" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                <article class="card service-card reveal" data-service="Microagulhamento" data-slug="microagulhamento">
+                  <div class="service-card__image">
+                    <img src="assets/servicos/microagulhamento.png" alt="" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+                  </div>
+                  <div class="service-card__content">
+                    <span class="card__icon">12</span>
+                    <h3>Microagulhamento</h3>
+                    <p>Por meio de microagulhas estéreis de alta precisão, estimula os fibroblastos a produzirem uma nova e densa camada de colágeno e elastina. Principais indicações: cicatrizes de acne e estrias, linhas de expressão e envelhecimento precoce, melasma e hiperpigmentação, poros abertos, textura irregular e terapia capilar (queda de cabelo e fortalecimento dos fios).</p>
+                    <ul class="service-card__meta" aria-label="Detalhes do serviço Microagulhamento">
+                      <li>Duração: Sob avaliação</li>
+                    </ul>
+                    <a class="service-card__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20Microagulhamento" target="_blank" rel="noopener noreferrer">Quero agendar este serviço</a>
+                  </div>
+                </article>
+                </div>
+              </div>
+              <button class="services-carousel__btn services-carousel__btn--prev" aria-label="Serviço anterior" type="button">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="services-carousel__btn services-carousel__btn--next" aria-label="Próximo serviço" type="button">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <p class="services-note reveal">
+            Valores definidos no atendimento individual após avaliação. Entre em contato para mais informações.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="diferenciais">
+        <div class="container split split--reverse differentials reveal">
+          <div class="feature-panel">
+            <article class="feature-panel__item">
+              <strong>Atendimento humano</strong>
+              <p>Escuta ativa, orientação sem pressa e comunicação clara em cada etapa.</p>
+            </article>
+            <article class="feature-panel__item">
+              <strong>Ambiente acolhedor</strong>
+              <p>Paleta suave, organização visual e sensação de conforto desde a entrada.</p>
+            </article>
+            <article class="feature-panel__item">
+              <strong>Experiência premium</strong>
+              <p>Detalhes bem resolvidos para transmitir profissionalismo e confiança.</p>
+            </article>
+          </div>
+
+          <div class="differentials__content">
+            <span class="eyebrow">Diferenciais</span>
+            <h2>Mais do que beleza: uma experiência que transmite segurança.</h2>
+            <p>
+              Da primeira conversa ao pós-atendimento, cada etapa foi desenhada para unir
+              resultado estético, previsibilidade e uma experiência leve para a cliente.
+            </p>
+
+            <ul class="differentials__proof" aria-label="Provas de qualidade do atendimento">
+              <li>Materiais descartáveis e protocolos higiênicos em todas as sessões.</li>
+              <li>Atendimento com hora marcada para evitar espera e correria.</li>
+              <li>Orientação prática para manter resultado entre as visitas.</li>
+            </ul>
+
+            <ol class="differentials__steps" aria-label="Etapas da experiência Anne Patrocínio">
+              <li>
+                <strong>1. Escuta e avaliação</strong>
+                <span>Entendimento do objetivo para indicar o protocolo mais adequado.</span>
+              </li>
+              <li>
+                <strong>2. Procedimento personalizado</strong>
+                <span>Técnica ajustada ao seu perfil com foco em conforto e naturalidade.</span>
+              </li>
+              <li>
+                <strong>3. Orientação final</strong>
+                <span>Cuidados simples para prolongar os resultados no dia a dia.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="spa-eventos">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Spa em Eventos</span>
+            <h2>Escalda-pés para casamentos e eventos em Ubá-MG</h2>
+            <p>
+              Leve uma pausa acolhedora e relaxamento imediato aos seus convidados. Um escalda-pés de 10 a 15 minutos por pessoa, preparado com carinho para proporcionar bem-estar durante a celebração.
+            </p>
+          </div>
+
+          <div class="cards-grid spa-eventos-grid">
+            <article class="card spa-evento-card reveal">
+              <div class="spa-evento__image">
+                <img src="assets/spa-eventos/evento-intimo.png" alt="Evento Íntimo - Escalda-pés para até 15 convidados" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+              </div>
+              <div class="spa-evento__icon">01</div>
+              <div class="spa-evento__content">
+                <h3>Evento Íntimo</h3>
+                <p class="spa-evento__capacity">Até 15 convidados</p>
+                <p>Ideal para aniversários menores, chás e reuniões intimistas, com atendimento de 10 a 15 min por convidado.</p>
+              </div>
+              <a class="spa-evento__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20or%C3%A7amento%20para%20Evento%20%C3%8Dntimo%20(Escalda-p%C3%A9s%20em%20evento%20at%C3%A9%2015%20convidados)" target="_blank" rel="noopener noreferrer">Solicitar orçamento</a>
+            </article>
+
+            <article class="card spa-evento-card reveal">
+              <div class="spa-evento__image">
+                <img src="assets/spa-eventos/evento-medio.png" alt="Evento Médio - Escalda-pés para 15 a 35 convidados" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+              </div>
+              <div class="spa-evento__icon">02</div>
+              <div class="spa-evento__content">
+                <h3>Evento Médio</h3>
+                <p class="spa-evento__capacity">15 a 35 convidados</p>
+                <p>Pensado para celebrações familiares, noivados e aniversários com fluxo contínuo de convidados buscando relaxar durante a festa.</p>
+              </div>
+              <a class="spa-evento__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20or%C3%A7amento%20para%20Evento%20M%C3%A9dio%20(Escalda-p%C3%A9s%20em%20evento%2015%20a%2035%20convidados)" target="_blank" rel="noopener noreferrer">Solicitar orçamento</a>
+            </article>
+
+            <article class="card spa-evento-card reveal">
+              <div class="spa-evento__image">
+                <img src="assets/spa-eventos/grande-evento-casamento.png" alt="Grande Evento & Casamentos - Escalda-pés para acima de 35 convidados" loading="lazy" data-fallback="assets/images/logotipo.PNG" />
+              </div>
+              <div class="spa-evento__icon">03</div>
+              <div class="spa-evento__content">
+                <h3>Grande Evento &amp; Casamentos</h3>
+                <p class="spa-evento__capacity">Acima de 35 convidados</p>
+                <p>Estrutura sob medida para casamentos e festas maiores, com organização de atendimento ágil de 10 a 15 min por pessoa.</p>
+              </div>
+              <a class="spa-evento__link" href="https://wa.me/5532984101157?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20or%C3%A7amento%20para%20Grande%20Evento%20%26%20Casamentos%20(Escalda-p%C3%A9s%20em%20evento%20acima%20de%2035%20convidados)" target="_blank" rel="noopener noreferrer">Solicitar orçamento</a>
+            </article>
+          </div>
+
+          <p class="services-note reveal">
+            Valores e detalhes sob consulta. Entre em contato para personalizar o seu evento.
+          </p>
+        </div>
+      </section>
+
+      <section class="section cta" id="contato">
+        <div class="container cta__box reveal">
+          <div>
+            <span class="eyebrow">Agende agora</span>
+            <h2>Pronta para cuidar de você?</h2>
+            <p>
+              Use o formulário rápido ao lado para enviar uma mensagem inicial pelo WhatsApp
+              — respondemos em breve para confirmar disponibilidade.
+            </p>
+          </div>
+
+          <form class="cta__form" aria-label="Formulário rápido de contato">
+            <label class="visually-hidden" for="cta-name">Nome</label>
+            <input id="cta-name" name="name" type="text" placeholder="Seu nome" autocomplete="name" />
+
+            <label class="visually-hidden" for="cta-phone">Telefone</label>
+            <input id="cta-phone" name="phone" type="tel" inputmode="tel" placeholder="(32) 9 8410-1157" autocomplete="tel" />
+
+            <label class="visually-hidden" for="cta-msg">Mensagem</label>
+            <textarea id="cta-msg" name="message" rows="3" placeholder="Quero agendar uma limpeza de pele..." required aria-required="true"></textarea>
+
+            <button type="submit" class="button button--primary button--large">Enviar pelo WhatsApp</button>
+
+            <p class="cta__small">Também atendemos via WhatsApp e Instagram; preferências serão confirmadas no contato.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" aria-labelledby="footer-heading">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a class="brand" href="#hero" aria-label="Ir para o topo">
+            <img class="brand__logo" src="assets/images/logocompleta.PNG" alt="" />
+            <span>
+              <strong>Anne Patrocínio</strong>
+              <small>Estética &amp; Bem-estar</small>
+            </span>
+          </a>
+          <p class="footer__desc">Espaço especializado em atendimentos humanizados e resultados naturais.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Links principais">
+          <h3 id="footer-heading" class="visually-hidden">Rodapé</h3>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#spa-eventos">Spa em Eventos</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <strong>Contato</strong>
+          <p>WhatsApp: <a href="https://wa.me/5532984101157" target="_blank" rel="noopener noreferrer">(32) 9 8410-1157</a></p>
+          <p>Localização: <strong>Ubá - MG</strong></p>
+        </div>
+
+        <div class="footer__socials">
+          <strong>Siga-nos</strong>
+          <div class="social-list" aria-label="Redes sociais">
+            <a href="https://instagram.com/annepatrocinioestetica" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social">IG</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__legal">
+        <p>&copy; <span data-year></span> Anne Patrocínio — Estética &amp; Bem-estar. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>

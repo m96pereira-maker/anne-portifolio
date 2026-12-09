@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Anne Patrocínio — Estética & Bem-estar | Landing Page
 
 Landing page profissional para a clínica **Anne Patrocínio — Estética & Bem-estar**, localizada em **Ubá-MG**. Desenvolvida com HTML5, CSS3 e JavaScript vanilla, focada em performance, acessibilidade e design responsivo.
